@@ -21,7 +21,7 @@ export const site = {
 export const hero = {
   kicker: "Daniel Hansson aka PanamaDonne",
   note: "Open to a hire, or as a consultant, depending on your needs.",
-  lede: "Product focused, agentic, development.",
+  lede: "Product focused development",
 } as const;
 
 export const facts = [
@@ -317,4 +317,13 @@ export const earlier = [
 
 export const about = [
   "Software developer based in Malmö, Sweden. History, mainly, in startups, and therefore product focused.",
+] as const;
+
+export const hobbies = [
+  {
+    title: "Radio Days",
+    summary: "A voice agent. An ESP32-S3 talks to a local home server.",
+    href: "https://github.com/PanamaDonne/radio-days",
+    label: "GitHub",
+  },
 ] as const;

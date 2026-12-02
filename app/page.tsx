@@ -4,6 +4,7 @@ import { Container } from "@/components/container";
 import {
   about,
   earlier,
+  hobbies,
   facts,
   hero,
   featuredOrder,
@@ -123,6 +124,28 @@ export default function HomePage() {
       </section>
 
       <section className="border-t border-border">
+        <Container className="py-16 md:py-24">
+          <h2 className="text-4xl tracking-tight md:text-5xl">Hobby project</h2>
+          <div className="mt-12">
+            {hobbies.map((hobby) => (
+              <article key={hobby.title} className="border-t border-border py-8">
+                <h3 className="text-3xl tracking-tight">{hobby.title}</h3>
+                <p className="mt-4 max-w-2xl leading-relaxed">{hobby.summary}</p>
+                <a
+                  href={hobby.href}
+                  className="mt-4 inline-flex text-sm underline decoration-border underline-offset-4 hover:decoration-foreground"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  {hobby.label}
+                </a>
+              </article>
+            ))}
+          </div>
+        </Container>
+      </section>
+
+      <section className="border-t border-border">
         <Container className="grid gap-16 py-16 md:grid-cols-12 md:py-24">
           <div className="md:col-span-5">
             <h2 className="text-4xl tracking-tight">Before Shinner</h2>
@@ -152,7 +175,7 @@ export default function HomePage() {
               height={380}
               className="mt-6 w-full"
             />
-            <p className="mt-3 text-sm text-muted-foreground">Mid 90's</p>
+            <p className="mt-3 text-sm text-muted-foreground">Mid 90's shifty</p>
             <div className="mt-6 grid gap-4 leading-relaxed">
               {about.map((paragraph) => (
                 <p key={paragraph}>{paragraph}</p>
