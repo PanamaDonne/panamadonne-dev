@@ -11,8 +11,7 @@ export default function NotFound() {
           This page is not here.
         </h1>
         <p className="mt-4 max-w-md leading-relaxed text-muted-foreground">
-          The work, the ways to hire me, and the note to start are on the front
-          page.
+          The work and the note to start are on the front page.
         </p>
         <Link
           href="/"

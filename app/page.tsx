@@ -8,8 +8,6 @@ import {
   earlier,
   facts,
   hero,
-  offers,
-  pricing,
   site,
   steps,
   featuredOrder,
@@ -138,44 +136,6 @@ export default function HomePage() {
               );
             })}
           </div>
-        </Container>
-      </section>
-
-      <section id="hire" className="scroll-mt-20 border-t border-border">
-        <Container className="py-16 md:py-24">
-          <div className="max-w-2xl">
-            <h2 className="text-4xl tracking-tight md:text-5xl">
-              Three ways to hire me
-            </h2>
-            <p className="mt-4 leading-relaxed text-muted-foreground">
-              I work as one person. You get me in the code, the reviews, and
-              the release.
-            </p>
-          </div>
-          <ol className="mt-12">
-            {offers.map((offer) => (
-              <li
-                key={offer.index}
-                className="grid gap-3 border-t border-border py-8 md:grid-cols-12 md:gap-8"
-              >
-                <p className="text-sm text-muted-foreground md:col-span-1">
-                  {offer.index}
-                </p>
-                <h3 className="text-3xl tracking-tight md:col-span-3">
-                  {offer.title}
-                </h3>
-                <div className="md:col-span-8">
-                  <p className="leading-relaxed">{offer.summary}</p>
-                  <p className="mt-3 leading-relaxed text-muted-foreground">
-                    {offer.detail}
-                  </p>
-                </div>
-              </li>
-            ))}
-          </ol>
-          <p className="max-w-2xl border-t border-border pt-8 leading-relaxed">
-            {pricing}
-          </p>
         </Container>
       </section>
 

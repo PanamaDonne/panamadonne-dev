@@ -279,30 +279,6 @@ export function isStudySlug(value: string): value is StudySlug {
   return (studyOrder as readonly string[]).includes(value);
 }
 
-export const offers = [
-  {
-    index: "01",
-    title: "Build",
-    summary: "A defined slice of a product, taken through to a release.",
-    detail:
-      "You might have a prototype, a spec, or an app that stalled. I take one agreed piece through the build and the store or the deploy. You leave with the code, the accounts, and something people can open.",
-  },
-  {
-    index: "02",
-    title: "Embedded",
-    summary: "A senior developer inside your team, a few days a week.",
-    detail:
-      "Useful when the product already has people on it and the missing piece is mobile judgment: architecture, the risky feature, reviews, and the release. I join the work you already have. Your team can run it when I step back.",
-  },
-  {
-    index: "03",
-    title: "Rescue",
-    summary: "The app is stuck. First we name what to fix.",
-    detail:
-      "Review keeps coming back. A React Native upgrade is being avoided. Capture, sync, or the release pipeline is flaky. I start with a short look at the code and write down what matters. Then I fix that, if you want me to.",
-  },
-] as const;
-
 export const steps = [
   {
     index: "01",
@@ -360,6 +336,3 @@ export const about = [
   "I am at Shinner through 31 December 2026. I am lining up independent work for January. If you want to start then, the useful time to write is now.",
   "I work in Swedish, English, and Portuguese. Jag tar nya uppdrag från januari 2027.",
 ] as const;
-
-export const pricing =
-  "I price the engagement in writing before it starts. A build has a scope. Embedded time has a weekly shape. A rescue starts small enough that you can stop after the plan.";

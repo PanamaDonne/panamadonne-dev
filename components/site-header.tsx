@@ -5,7 +5,6 @@ import { site } from "@/lib/site";
 
 const links = [
   { href: "/#work", label: "Work" },
-  { href: "/#hire", label: "Hire" },
   { href: "/#start", label: "Start" },
 ] as const;
 

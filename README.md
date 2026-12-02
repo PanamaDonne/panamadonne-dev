@@ -23,7 +23,7 @@ A grid of projects asks a buyer to guess what you do. This site says it.
 
 - One person, named, in Malmö.
 - Available from January 2027. Conversations happen before that.
-- Three ways in: build, embedded, rescue.
+- The work, then a note to start a conversation.
 - Two pieces of work, with what was actually owned. No invented metrics.
 - A note that leaves in the visitor’s own email, so the site needs no form backend.
 
