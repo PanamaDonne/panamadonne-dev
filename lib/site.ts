@@ -152,7 +152,7 @@ export const studies: Record<StudySlug, Study> = {
   },
   tattoo: {
     slug: "tattoo",
-    title: "Tattoo",
+    title: "INQtool",
     years: "2026",
     role: "Shipped",
     summary:
@@ -236,18 +236,18 @@ export const studies: Record<StudySlug, Study> = {
   },
   brainrot: {
     slug: "brainrot",
-    title: "Brainrot",
+    title: "Euphoria",
     years: "Client",
     role: "SDK and app",
     summary:
       "An on-chain betting game in crypto. I built the TypeScript SDK and the web3 client that talks to the contracts.",
     stack: ["TypeScript", "React 19", "Pyth"],
-    links: [],
+    links: [{ label: "Demo", href: "https://euphoria.finance/trade-demo" }],
     sections: [
       {
         heading: "What I built",
         paragraphs: [
-          "Brainrot is an on-chain betting game for crypto. Bets sit on a grid, in a web3 client. I built the TypeScript SDK and the React 19 app: wallet connect, session keys, deposits, live prices from Pyth, bet placement, and a canvas trading chart, against the contracts and a relayer. The product belongs to the client.",
+          "Euphoria is an on-chain betting game for crypto. Bets sit on a grid, in a web3 client. I built the TypeScript SDK and the React 19 app: wallet connect, session keys, deposits, live prices from Pyth, bet placement, and a canvas trading chart, against the contracts and a relayer. The product belongs to the client.",
         ],
       },
     ],

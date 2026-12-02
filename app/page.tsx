@@ -13,7 +13,7 @@ import {
 export default function HomePage() {
   return (
     <main>
-      <section className="bg-[#f7f3ec]">
+      <section className="bg-[#efe8f6]">
       <Container className="grid gap-14 py-16 md:grid-cols-12 md:gap-8 md:py-24">
         <div className="@container md:col-span-8">
           <p className="text-[clamp(1.125rem,5.5vw,1.5rem)] font-semibold whitespace-nowrap text-muted-foreground">
