@@ -101,12 +101,6 @@ export const studies: Record<StudySlug, Study> = {
           "Shinner is a small company. The brand, the community, and the partnerships belong to the people who built those. My part was the software that had to keep going out.",
         ],
       },
-      {
-        heading: "What the years were made of",
-        paragraphs: [
-          "A map only matters if adding a spot is reliable. An event only matters if it exists on the day. A currency only matters if the numbers stay correct. Those problems, and the upgrades you cannot skip if you want the app to build next year, are what the five years were.",
-        ],
-      },
     ],
   },
   shineye: {

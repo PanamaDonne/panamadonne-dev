@@ -31,9 +31,6 @@ export function SiteHeader() {
             </Link>
           ))}
         </nav>
-        <p className="inline-flex min-h-11 items-center text-sm text-stamp sm:ml-auto">
-          Available {site.available}
-        </p>
       </Container>
     </header>
   );
