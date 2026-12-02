@@ -19,24 +19,15 @@ export const site = {
 } as const;
 
 export const hero = {
-  kicker: "Developer · Malmö",
-  title: "I build the app, then I stay until it ships.",
-  lede: "Native iOS, React Native, and TypeScript products on the web. Eighteen years of building things people use.",
+  kicker: "Daniel Hansson aka PanamaDonne",
+  note: "Open to a hire, or as a consultant, depending on your needs.",
+  lede: "Product focused, agentic, development.",
 } as const;
 
 export const facts = [
-  {
-    label: "Since 2008",
-    text: "Product work across iOS, Android, and the server.",
-  },
-  {
-    label: "Malmö",
-    text: "On site in Malmö & Copenhagen.",
-  },
-  {
-    label: "Three languages",
-    text: "Swedish, English, and Portuguese.",
-  },
+  "Product work across mobile apps, web & the server.",
+  "On site / hybrid in Malmö / Lund & Copenhagen. Remote elsewhere",
+  "I speak Swedish, English and Portuguese (BR)",
 ] as const;
 
 export type StudySlug =
@@ -125,13 +116,6 @@ export const studies: Record<StudySlug, Study> = {
           "I built the iOS app. It is Swift and SwiftUI. Capture runs through AVFoundation. The fisheye is a Metal treatment on a full-sensor readout, and the footage stays on the device. The capture path includes an external microphone, Bluetooth, and framing that stays correct when you move between 30 and 60 frames a second.",
         ],
       },
-      {
-        heading: "The path to the store",
-        paragraphs: [
-          "The idea began as a prototype, then paused. When the team picked it up again, design, filming, and testing were shared. I was in the code. App Store review sent it back: subscriptions had to be labeled, screenshots and metadata redone. A public note from the team counted eight submissions. It was approved in July 2025.",
-          "Releases continued after approval, including fixes for newer iPhones. The store listing says the app collects no data.",
-        ],
-      },
     ],
   },
   prapp: {
@@ -140,8 +124,8 @@ export const studies: Record<StudySlug, Study> = {
     years: "Shinner",
     role: "Product",
     summary:
-      "An AI colleague for the working day. Forward a mail, or connect a calendar and an inbox. A Shinner product. I built it.",
-    stack: ["TypeScript", "Vercel", "Supabase", "Anthropic", "Mailgun"],
+      "An AI colleague on Claude for the working day. Forward a mail, or connect a calendar and an inbox. A Shinner product. I built it.",
+    stack: ["TypeScript", "Vercel", "Supabase", "Anthropic", "OpenAI", "Mailgun"],
     links: [{ label: "prapp.me", href: "https://prapp.me" }],
     sections: [
       {
@@ -156,6 +140,12 @@ export const studies: Record<StudySlug, Study> = {
           "Inbox and calendar connect for Gmail, Outlook through Microsoft Graph, and Apple through IMAP and iCloud CalDAV. Connections are read-only. They can be removed from the workspace, and they honour a list of senders Präpp never reads.",
           "Briefs skip empty days, remember earlier weeks, and list unanswered threads under “väntar på dig”. Offert-vakten watches sent quotes and drafts a follow-up when a thread has gone quiet. Präpp writes the draft. The send stays with the person.",
           "There is a shared workspace for a team: invites, todos, shared briefs, and a monthly pack of receipts and invoices pulled from the inbox. I also did the pilot onboarding, the public data-handling page, and the Google OAuth approval for production calendar access.",
+        ],
+      },
+      {
+        heading: "The model",
+        paragraphs: [
+          "Claude summarises, extracts, and drafts. OpenAI, in the EU, supplies models and embeddings. Präpp writes the draft. The person sends. Memory stays in our own database, not in the model.",
         ],
       },
     ],
@@ -197,14 +187,9 @@ export const studies: Record<StudySlug, Study> = {
     years: "Shinlab",
     role: "Web, then handoff",
     summary:
-      "A web app for daily self-assessment through peri- and menopause. I built it, including the B2B onboarding, and handed it to the client.",
+      "A web app for daily self-assessment through peri- and menopause, with AI summaries and tips. I built it, including the B2B onboarding, and handed it to the client.",
     stack: ["React 19", "Supabase", "Vercel"],
-    links: [
-      {
-        label: "Demo repo",
-        href: "https://github.com/PanamaDonne/vivame-demo",
-      },
-    ],
+    links: [],
     sections: [
       {
         heading: "The product",
@@ -215,7 +200,7 @@ export const studies: Record<StudySlug, Study> = {
       {
         heading: "What I owned",
         paragraphs: [
-          "I built the web app. AI summaries and tips run in Supabase Edge Functions. The work included B2B onboarding and the handoff, so the client could run it. React 19, Supabase, and Vercel.",
+          "I built the web app. AI summaries and tips run in Supabase Edge Functions, next to the daily self-assessment. The work included B2B onboarding and the handoff, so the client could run it. React 19, Supabase, and Vercel.",
         ],
       },
     ],
@@ -331,8 +316,5 @@ export const earlier = [
 ] as const;
 
 export const about = [
-  "I live in Malmö. In skateboarding I am Panama: a skate shop, years in Brazil, then back to software. The last five years I have been the developer at Shinner, on the community app, on Shineye, and on the other products below.",
-  "Client work at Shinner shipped under the name Shinlab, and the client kept the product. Vivame and the Soop mobile app shipped that way. Brainrot was client work too. That is how I work on my own too: you keep the repository, the store accounts, and a product you can run without me.",
-  "I am at Shinner through 31 December 2026. I am lining up independent work for January. If you want to start then, the useful time to write is now.",
-  "I work in Swedish, English, and Portuguese. Jag tar nya uppdrag från januari 2027.",
+  "Software developer based in Malmö, Sweden. History, mainly, in startups, and therefore product focused.",
 ] as const;

@@ -1,6 +1,6 @@
 import { Suspense } from "react";
 import type { Metadata, Viewport } from "next";
-import { Newsreader, Schibsted_Grotesk } from "next/font/google";
+import { Host_Grotesk } from "next/font/google";
 import { headers } from "next/headers";
 import { connection } from "next/server";
 
@@ -10,15 +10,9 @@ import { site } from "@/lib/site";
 
 import "./globals.css";
 
-const sans = Schibsted_Grotesk({
+const sans = Host_Grotesk({
   subsets: ["latin"],
-  variable: "--font-schibsted",
-  display: "swap",
-});
-
-const serif = Newsreader({
-  subsets: ["latin"],
-  variable: "--font-newsreader",
+  variable: "--font-sans-face",
   display: "swap",
 });
 
@@ -67,7 +61,7 @@ async function metadataBase(): Promise<URL> {
 }
 
 export const viewport: Viewport = {
-  themeColor: "#f3efe6",
+  themeColor: "#f5f5f5",
   colorScheme: "light",
 };
 
@@ -90,7 +84,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
-      className={`${sans.variable} ${serif.variable} h-full antialiased`}
+      className={`${sans.variable} h-full antialiased`}
     >
       <body className="flex min-h-full flex-col">
         <a

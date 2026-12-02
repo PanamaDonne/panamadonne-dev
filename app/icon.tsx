@@ -13,8 +13,8 @@ export default function Icon() {
           display: "flex",
           alignItems: "center",
           justifyContent: "center",
-          background: "#1c1915",
-          color: "#f3efe6",
+          background: "#111111",
+          color: "#f5f5f5",
           fontSize: 13,
           letterSpacing: -0.4,
         }}

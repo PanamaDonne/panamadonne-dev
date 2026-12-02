@@ -1,6 +1,5 @@
 import Link from "next/link";
 
-import { buttonVariants } from "@/components/ui/button";
 import { ContactForm } from "@/components/contact-form";
 import { Container } from "@/components/container";
 import {
@@ -8,57 +7,35 @@ import {
   earlier,
   facts,
   hero,
-  site,
-  steps,
   featuredOrder,
   moreOrder,
   studies,
 } from "@/lib/site";
-import { cn } from "cn";
-
-const textLink =
-  "inline-flex min-h-11 items-center underline decoration-border underline-offset-4 hover:decoration-foreground";
-
 export default function HomePage() {
   return (
     <main>
       <Container className="grid gap-14 py-16 md:grid-cols-12 md:gap-8 md:py-24">
-        <div className="md:col-span-8">
-          <p className="text-sm tracking-[0.14em] text-muted-foreground uppercase">
+        <div className="@container md:col-span-8">
+          <p className="text-base font-semibold text-muted-foreground">
             {hero.kicker}
           </p>
-          <h1 className="mt-4 max-w-4xl text-[clamp(2.7rem,7vw,5.5rem)] leading-[0.96] tracking-tight">
-            {hero.title}
-          </h1>
-          <p className="mt-6 max-w-xl text-lg leading-relaxed text-muted-foreground">
-            {hero.lede}
+          <p className="mt-2 leading-none whitespace-nowrap text-[clamp(0.625rem,3.45cqi,0.875rem)]">
+            {hero.note}
           </p>
-          <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-            <Link
-              href="/#start"
-              className={cn(buttonVariants(), "h-12 px-5 text-base")}
-            >
-              Start a conversation
-            </Link>
-            <Link
-              href="/#work"
-              className={cn(
-                buttonVariants({ variant: "outline" }),
-                "h-12 px-5 text-base",
-              )}
-            >
-              See the work
-            </Link>
-          </div>
+          <h1 className="mt-4 max-w-4xl text-[clamp(1.25rem,3.2vw,2.15rem)] leading-tight font-normal">
+            {hero.lede}
+          </h1>
         </div>
-        <dl className="grid content-end gap-5 md:col-span-4">
+        <ul className="grid content-end gap-5 md:col-span-4">
           {facts.map((fact) => (
-            <div key={fact.label} className="border-t border-border pt-3">
-              <dt className="text-sm text-stamp">{fact.label}</dt>
-              <dd className="mt-1 text-sm leading-relaxed">{fact.text}</dd>
-            </div>
+            <li
+              key={fact}
+              className="border-t border-border pt-3 text-sm leading-relaxed"
+            >
+              {fact}
+            </li>
           ))}
-        </dl>
+        </ul>
       </Container>
 
       <section id="work" className="scroll-mt-20 border-t border-border">
@@ -171,40 +148,13 @@ export default function HomePage() {
         </Container>
       </section>
 
-      <section id="start" className="scroll-mt-20 border-t border-border">
+      <section id="start" className="scroll-mt-24 border-t border-border">
         <Container className="grid gap-12 py-16 md:grid-cols-12 md:py-24">
-          <div className="md:col-span-5">
-            <h2 className="text-4xl tracking-tight md:text-5xl">
-              Start a conversation
-            </h2>
-            <p className="mt-4 leading-relaxed text-muted-foreground">
-              Work starts {site.available}. Write now if you want a place in
-              that month.
-            </p>
-            <ol className="mt-8">
-              {steps.map((step) => (
-                <li key={step.index} className="border-t border-border py-4">
-                  <p className="text-sm text-stamp">
-                    {step.index} {step.title}
-                  </p>
-                  <p className="mt-1 leading-relaxed">{step.text}</p>
-                </li>
-              ))}
-            </ol>
-            <p className="mt-6 text-sm leading-relaxed">
-              Or write directly to{" "}
-              <a href={`mailto:${site.email}`} className={textLink}>
-                {site.email}
-              </a>{" "}
-              or call{" "}
-              <a href={site.phoneHref} className={textLink}>
-                {site.phone}
-              </a>
-              .
-            </p>
-          </div>
           <div className="md:col-span-7">
-            <ContactForm />
+            <h2 className="text-4xl tracking-tight md:text-5xl">Contact me</h2>
+            <div className="mt-8">
+              <ContactForm />
+            </div>
           </div>
         </Container>
       </section>

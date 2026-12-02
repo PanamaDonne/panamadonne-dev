@@ -5,9 +5,7 @@ import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
-import { Textarea } from "@/components/ui/textarea";
 import {
-  ENGAGEMENTS,
   composeInquiry,
   emptyInquiry,
   validateInquiry,
@@ -17,9 +15,8 @@ import {
   type InquiryField,
 } from "@/lib/inquiry";
 import { site } from "@/lib/site";
-import { cn } from "cn";
 
-const fieldOrder: InquiryField[] = ["name", "email", "engagement", "message"];
+const fieldOrder: InquiryField[] = ["name", "email"];
 
 const controlClass = "h-12 px-3 text-base md:text-base";
 
@@ -137,82 +134,6 @@ export function ContactForm() {
         />
       </div>
 
-      <fieldset className="grid gap-3" aria-describedby={errors.engagement ? "field-engagement-error" : undefined}>
-        <legend className="flex min-h-11 items-end text-sm font-medium">
-          What do you need?
-        </legend>
-        <div className="grid gap-2 sm:grid-cols-2">
-          {ENGAGEMENTS.map((option) => {
-            const selected = inquiry.engagement === option.id;
-            return (
-              <label
-                key={option.id}
-                className={cn(
-                  "flex cursor-pointer gap-3 border px-3 py-3 has-[:focus-visible]:border-ring has-[:focus-visible]:ring-3 has-[:focus-visible]:ring-ring/50",
-                  selected ? "border-foreground bg-secondary" : "border-border",
-                )}
-              >
-                <input
-                  id={option.id === "build" ? "field-engagement" : undefined}
-                  className="mt-1 accent-foreground"
-                  type="radio"
-                  name="engagement"
-                  value={option.id}
-                  checked={selected}
-                  onChange={() => update("engagement", option.id)}
-                />
-                <span>
-                  <span className="block text-sm font-medium">{option.label}</span>
-                  <span className="mt-1 block text-sm text-muted-foreground">
-                    {option.hint}
-                  </span>
-                </span>
-              </label>
-            );
-          })}
-        </div>
-        {errors.engagement ? (
-          <p id="field-engagement-error" className="text-sm text-stamp">
-            {errors.engagement}
-          </p>
-        ) : null}
-      </fieldset>
-
-      <div className="grid gap-2">
-        <Label htmlFor="field-timing" className="min-h-11 items-end">
-          When do you want to start?
-        </Label>
-        <Input
-          id="field-timing"
-          name="timing"
-          value={inquiry.timing}
-          placeholder="January is open. Later is fine too."
-          onChange={(event) => update("timing", event.target.value)}
-          className={controlClass}
-        />
-      </div>
-
-      <div className="grid gap-2">
-        <Label htmlFor="field-message" className="min-h-11 items-end">
-          What are you trying to ship?
-        </Label>
-        <Textarea
-          id="field-message"
-          name="message"
-          value={inquiry.message}
-          placeholder="Where it is now: a prototype, a live app, or a pile of notes."
-          onChange={(event) => update("message", event.target.value)}
-          aria-invalid={errors.message ? true : undefined}
-          aria-describedby={errors.message ? "field-message-error" : undefined}
-          className="min-h-40 px-3 py-3 text-base md:text-base"
-        />
-        {errors.message ? (
-          <p id="field-message-error" className="text-sm text-stamp">
-            {errors.message}
-          </p>
-        ) : null}
-      </div>
-
       {submitted && errorCount > 0 ? (
         <p role="alert" className="text-sm text-stamp">
           {errorCount === 1
@@ -223,11 +144,8 @@ export function ContactForm() {
 
       <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
         <Button type="submit" className="h-12 px-5 text-base">
-          Write the email
+          Send
         </Button>
-        <p className="text-sm text-muted-foreground">
-          Opens your email app. Nothing is stored here.
-        </p>
       </div>
 
       {ready ? (

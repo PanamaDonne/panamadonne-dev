@@ -26,30 +26,11 @@ export function SiteFooter() {
             </a>
           </li>
           <li>
-            <a
-              href={site.github}
-              className={linkClass}
-              target="_blank"
-              rel="noreferrer"
-            >
-              GitHub
-            </a>
-          </li>
-          <li>
-            <a href={`mailto:${site.email}`} className={linkClass}>
-              Email
-            </a>
-          </li>
-          <li>
             <a href={site.phoneHref} className={linkClass}>
               {site.phone}
             </a>
           </li>
         </ul>
-        <p className="mt-10 max-w-md text-sm text-muted-foreground">
-          {site.name} · {site.city}. This site stores nothing and runs no
-          analytics. A note you write leaves with your email app.
-        </p>
       </Container>
     </footer>
   );

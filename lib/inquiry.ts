@@ -84,14 +84,8 @@ export function validateInquiry(inquiry: Inquiry): InquiryErrors {
     errors.email = "That email looks incomplete.";
   }
 
-  if (inquiry.engagement === "") {
-    errors.engagement = "Choose a shape. Not sure yet is welcome.";
-  }
-
   const message = inquiry.message.trim();
-  if (message.length === 0) {
-    errors.message = "Say what you are trying to ship.";
-  } else if (message.length > MAX_MESSAGE_LENGTH) {
+  if (message.length > MAX_MESSAGE_LENGTH) {
     errors.message =
       "Keep the note under a few paragraphs. We can go into detail on a call.";
   }
@@ -114,23 +108,25 @@ export function composeInquiry(
     return null;
   }
 
-  if (inquiry.engagement === "") {
-    return null;
-  }
-
-  const subject = `January 2027 — ${engagementLabel(inquiry.engagement)} — ${inquiry.name.trim()}`;
+  const message = inquiry.message.trim();
+  const subject =
+    inquiry.engagement === ""
+      ? `January 2027 — ${inquiry.name.trim()}`
+      : `January 2027 — ${engagementLabel(inquiry.engagement)} — ${inquiry.name.trim()}`;
   const lines = [
     `Name: ${inquiry.name.trim()}`,
     `Email: ${inquiry.email.trim()}`,
     inquiry.company.trim().length > 0
       ? `Company: ${inquiry.company.trim()}`
       : null,
-    `Shape: ${engagementLabel(inquiry.engagement)}`,
+    inquiry.engagement === ""
+      ? null
+      : `Shape: ${engagementLabel(inquiry.engagement)}`,
     inquiry.timing.trim().length > 0
       ? `Timing: ${inquiry.timing.trim()}`
       : null,
-    "",
-    inquiry.message.trim(),
+    message.length > 0 ? "" : null,
+    message.length > 0 ? message : null,
   ].filter((line): line is string => line !== null);
 
   const body = lines.join("\n");

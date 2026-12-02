@@ -15,8 +15,8 @@ export default function OpenGraphImage() {
           display: "flex",
           flexDirection: "column",
           justifyContent: "space-between",
-          background: "#f3efe6",
-          color: "#1c1915",
+          background: "#f5f5f5",
+          color: "#111111",
           padding: "68px 72px",
         }}
       >
@@ -49,7 +49,7 @@ export default function OpenGraphImage() {
           }}
         >
           <span>Developer</span>
-          <span style={{ color: "#8f2e1f" }}>January 2027</span>
+          <span style={{ color: "#883021" }}>January 2027</span>
         </div>
       </div>
     ),

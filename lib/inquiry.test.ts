@@ -32,8 +32,8 @@ describe("validateInquiry", () => {
 
     assert.equal(errors.name, "Add your name.");
     assert.equal(errors.email, "Add an email I can reply to.");
-    assert.equal(errors.engagement, "Choose a shape. Not sure yet is welcome.");
-    assert.equal(errors.message, "Say what you are trying to ship.");
+    assert.equal(errors.engagement, undefined);
+    assert.equal(errors.message, undefined);
   });
 
   it("rejects an incomplete email", () => {
