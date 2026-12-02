@@ -84,9 +84,6 @@ export default function HomePage() {
                       <h3 className="text-4xl tracking-tight group-hover:underline">
                         {study.title}
                       </h3>
-                      <p className="mt-2 text-sm text-muted-foreground">
-                        {study.years} · {study.role}
-                      </p>
                     </div>
                     <div className="md:col-span-7">
                       <p className="leading-relaxed">{study.summary}</p>
@@ -127,9 +124,6 @@ export default function HomePage() {
                       <h3 className="text-3xl tracking-tight group-hover:underline">
                         {study.title}
                       </h3>
-                      <p className="mt-2 text-sm text-muted-foreground">
-                        {study.years} · {study.role}
-                      </p>
                     </div>
                     <div className="md:col-span-7">
                       <p className="leading-relaxed">{study.summary}</p>
