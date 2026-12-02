@@ -35,7 +35,6 @@ export default function HomePage() {
           <p className="mt-6 max-w-xl text-lg leading-relaxed text-muted-foreground">
             {hero.lede}
           </p>
-          <p className="mt-4 max-w-xl text-base leading-relaxed">{hero.offersLine}</p>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
             <Link
               href="/#start"
@@ -68,10 +67,6 @@ export default function HomePage() {
         <Container className="py-16 md:py-24">
           <div className="max-w-2xl">
             <h2 className="text-4xl tracking-tight md:text-5xl">Work</h2>
-            <p className="mt-4 text-muted-foreground">
-              Two products I kept for years, then other builds from the same
-              stretch. Where it was Shinlab, the client kept the product.
-            </p>
           </div>
           <div className="mt-12">
             {featuredOrder.map((slug, index) => {

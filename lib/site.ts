@@ -21,9 +21,7 @@ export const site = {
 export const hero = {
   kicker: "Developer · Malmö",
   title: "I build the app, then I stay until it ships.",
-  lede: "Native iOS, React Native, and TypeScript products on the web. Eighteen years of building things people open. The last five were at Shinner, on the apps and on client work under Shinlab. I take independent work from January 2027.",
-  offersLine:
-    "Build a release. Join a team a few days a week. Or unstick an app that has stalled.",
+  lede: "Native iOS, React Native, and TypeScript products on the web. Eighteen years of building things people use.",
 } as const;
 
 export const facts = [
@@ -33,15 +31,11 @@ export const facts = [
   },
   {
     label: "Malmö",
-    text: "On site in Sweden. Remote for everyone else.",
+    text: "On site in Malmö & Copenhagen.",
   },
   {
     label: "Three languages",
     text: "Swedish, English, and Portuguese.",
-  },
-  {
-    label: "January 2027",
-    text: "Free to start. Conversations are open now.",
   },
 ] as const;
 
@@ -75,7 +69,7 @@ export const studies: Record<StudySlug, Study> = {
     slug: "shinner",
     title: "Shinner",
     years: "2021–2026",
-    role: "App and backend",
+    role: "Fullstack",
     summary:
       "The community app for skateboarding. I owned the React Native client and the backend through five years of releases.",
     stack: [
@@ -107,7 +101,7 @@ export const studies: Record<StudySlug, Study> = {
     slug: "shineye",
     title: "Shineye",
     years: "2025",
-    role: "iOS, project lead",
+    role: "iOS",
     summary:
       "A fisheye camcorder that never leaves the iPhone. I built the native app and carried it through the App Store.",
     stack: ["Swift", "SwiftUI", "AVFoundation", "Metal"],
