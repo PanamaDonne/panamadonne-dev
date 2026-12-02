@@ -252,32 +252,26 @@ export const studies: Record<StudySlug, Study> = {
   brainrot: {
     slug: "brainrot",
     title: "Brainrot",
-    years: "Shinner",
-    role: "SDK and client",
+    years: "Client",
+    role: "SDK and app",
     summary:
-      "An on-chain grid betting game. I built the TypeScript SDK and the React client that talks to the contracts.",
+      "An on-chain grid betting game for a client. I built the TypeScript SDK and the React client that talks to the contracts.",
     stack: ["TypeScript", "React 19", "Pyth"],
     links: [],
     sections: [
       {
         heading: "What I built",
         paragraphs: [
-          "Brainrot is an on-chain grid betting game. I built the TypeScript SDK and the React 19 client: wallet connect, session keys, deposits, live prices from Pyth, bet placement, and a canvas trading chart, against the contracts and a relayer.",
+          "Brainrot is an on-chain grid betting game for a client. I built the TypeScript SDK and the React 19 client: wallet connect, session keys, deposits, live prices from Pyth, bet placement, and a canvas trading chart, against the contracts and a relayer. The product belongs to the client.",
         ],
       },
     ],
   },
 };
 
-export const featuredOrder = [
-  "shinner",
-  "shineye",
-  "prapp",
-  "tattoo",
-  "brainrot",
-] as const satisfies readonly StudySlug[];
+export const featuredOrder = ["shinner", "shineye", "prapp", "tattoo"] as const satisfies readonly StudySlug[];
 
-export const moreOrder = ["vivame", "soop"] as const satisfies readonly StudySlug[];
+export const moreOrder = ["vivame", "soop", "brainrot"] as const satisfies readonly StudySlug[];
 
 export const studyOrder: StudySlug[] = [...featuredOrder, ...moreOrder];
 
@@ -362,7 +356,7 @@ export const earlier = [
 
 export const about = [
   "I live in Malmö. In skateboarding I am Panama: a skate shop, years in Brazil, then back to software. The last five years I have been the developer at Shinner, on the community app, on Shineye, and on the other products below.",
-  "Client work at Shinner shipped under the name Shinlab, and the client kept the product. That includes Vivame and the Soop mobile app. That is how I work on my own too: you keep the repository, the store accounts, and a product you can run without me.",
+  "Client work at Shinner shipped under the name Shinlab, and the client kept the product. Vivame and the Soop mobile app shipped that way. Brainrot was client work too. That is how I work on my own too: you keep the repository, the store accounts, and a product you can run without me.",
   "I am at Shinner through 31 December 2026. I am lining up independent work for January. If you want to start then, the useful time to write is now.",
   "I work in Swedish, English, and Portuguese. Jag tar nya uppdrag från januari 2027.",
 ] as const;
