@@ -42,7 +42,12 @@ export default function HomePage() {
       <section id="work" className="scroll-mt-20 border-t border-border">
         <Container className="py-16 md:py-24">
           <div className="max-w-2xl">
-            <h2 className="text-4xl tracking-tight md:text-5xl">Work</h2>
+            <h2 className="text-4xl tracking-tight md:text-5xl">
+              Work
+              <span className="ml-4 align-baseline text-base text-muted-foreground">
+                2021 - Dec 2026
+              </span>
+            </h2>
           </div>
           <div className="mt-12">
             {featuredOrder.map((slug, index) => {
@@ -140,6 +145,14 @@ export default function HomePage() {
           </div>
           <div className="md:col-span-6 md:col-start-7">
             <h2 className="text-4xl tracking-tight">About</h2>
+            <img
+              src="/about-skate.jpg"
+              alt="Daniel Hansson skateboarding"
+              width={500}
+              height={380}
+              className="mt-6 w-full"
+            />
+            <p className="mt-3 text-sm text-muted-foreground">Mid 90's</p>
             <div className="mt-6 grid gap-4 leading-relaxed">
               {about.map((paragraph) => (
                 <p key={paragraph}>{paragraph}</p>
