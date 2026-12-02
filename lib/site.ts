@@ -255,14 +255,14 @@ export const studies: Record<StudySlug, Study> = {
     years: "Client",
     role: "SDK and app",
     summary:
-      "An on-chain grid betting game for a client. I built the TypeScript SDK and the React client that talks to the contracts.",
+      "An on-chain betting game in crypto. I built the TypeScript SDK and the web3 client that talks to the contracts.",
     stack: ["TypeScript", "React 19", "Pyth"],
     links: [],
     sections: [
       {
         heading: "What I built",
         paragraphs: [
-          "Brainrot is an on-chain grid betting game for a client. I built the TypeScript SDK and the React 19 client: wallet connect, session keys, deposits, live prices from Pyth, bet placement, and a canvas trading chart, against the contracts and a relayer. The product belongs to the client.",
+          "Brainrot is an on-chain betting game for crypto. Bets sit on a grid, in a web3 client. I built the TypeScript SDK and the React 19 app: wallet connect, session keys, deposits, live prices from Pyth, bet placement, and a canvas trading chart, against the contracts and a relayer. The product belongs to the client.",
         ],
       },
     ],
