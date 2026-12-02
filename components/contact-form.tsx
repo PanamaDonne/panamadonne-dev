@@ -80,7 +80,9 @@ export function ContactForm() {
   return (
     <form onSubmit={onSubmit} noValidate className="grid gap-6">
       <div className="grid gap-2">
-        <Label htmlFor="field-name">Name</Label>
+        <Label htmlFor="field-name" className="min-h-11 items-end">
+          Name
+        </Label>
         <Input
           id="field-name"
           name="name"
@@ -99,7 +101,9 @@ export function ContactForm() {
       </div>
 
       <div className="grid gap-2">
-        <Label htmlFor="field-email">Email</Label>
+        <Label htmlFor="field-email" className="min-h-11 items-end">
+          Email
+        </Label>
         <Input
           id="field-email"
           name="email"
@@ -120,7 +124,9 @@ export function ContactForm() {
       </div>
 
       <div className="grid gap-2">
-        <Label htmlFor="field-company">Company, if you have one</Label>
+        <Label htmlFor="field-company" className="min-h-11 items-end">
+          Company, if you have one
+        </Label>
         <Input
           id="field-company"
           name="company"
@@ -132,7 +138,9 @@ export function ContactForm() {
       </div>
 
       <fieldset className="grid gap-3" aria-describedby={errors.engagement ? "field-engagement-error" : undefined}>
-        <legend className="text-sm font-medium">What do you need?</legend>
+        <legend className="flex min-h-11 items-end text-sm font-medium">
+          What do you need?
+        </legend>
         <div className="grid gap-2 sm:grid-cols-2">
           {ENGAGEMENTS.map((option) => {
             const selected = inquiry.engagement === option.id;
@@ -171,7 +179,9 @@ export function ContactForm() {
       </fieldset>
 
       <div className="grid gap-2">
-        <Label htmlFor="field-timing">When do you want to start?</Label>
+        <Label htmlFor="field-timing" className="min-h-11 items-end">
+          When do you want to start?
+        </Label>
         <Input
           id="field-timing"
           name="timing"
@@ -183,7 +193,9 @@ export function ContactForm() {
       </div>
 
       <div className="grid gap-2">
-        <Label htmlFor="field-message">What are you trying to ship?</Label>
+        <Label htmlFor="field-message" className="min-h-11 items-end">
+          What are you trying to ship?
+        </Label>
         <Textarea
           id="field-message"
           name="message"

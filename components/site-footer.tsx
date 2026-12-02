@@ -2,7 +2,7 @@ import { Container } from "@/components/container";
 import { site } from "@/lib/site";
 
 const linkClass =
-  "underline decoration-border underline-offset-4 hover:decoration-foreground";
+  "inline-flex min-h-11 items-center underline decoration-border underline-offset-4 hover:decoration-foreground";
 
 export function SiteFooter() {
   return (
@@ -10,7 +10,7 @@ export function SiteFooter() {
       <Container className="py-14 md:py-20">
         <a
           href={`mailto:${site.email}`}
-          className="block max-w-full font-serif text-[clamp(1.7rem,5vw,3.25rem)] leading-tight tracking-tight [overflow-wrap:anywhere]"
+          className="flex min-h-11 max-w-full items-center font-serif text-[clamp(1.7rem,5vw,3.25rem)] leading-tight tracking-tight [overflow-wrap:anywhere]"
         >
           {site.email}
         </a>

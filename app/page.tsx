@@ -19,7 +19,7 @@ import {
 import { cn } from "cn";
 
 const textLink =
-  "underline decoration-border underline-offset-4 hover:decoration-foreground";
+  "inline-flex min-h-11 items-center underline decoration-border underline-offset-4 hover:decoration-foreground";
 
 export default function HomePage() {
   return (
