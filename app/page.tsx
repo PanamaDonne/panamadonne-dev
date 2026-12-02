@@ -1,6 +1,5 @@
 import Link from "next/link";
 
-import { ContactForm } from "@/components/contact-form";
 import { Container } from "@/components/container";
 import {
   about,
@@ -14,15 +13,16 @@ import {
 export default function HomePage() {
   return (
     <main>
+      <section className="bg-[#f7f3ec]">
       <Container className="grid gap-14 py-16 md:grid-cols-12 md:gap-8 md:py-24">
         <div className="@container md:col-span-8">
-          <p className="text-base font-semibold text-muted-foreground">
+          <p className="text-[clamp(1.125rem,5.5vw,1.5rem)] font-semibold whitespace-nowrap text-muted-foreground">
             {hero.kicker}
           </p>
           <p className="mt-2 leading-none whitespace-nowrap text-[clamp(0.625rem,3.45cqi,0.875rem)]">
             {hero.note}
           </p>
-          <h1 className="mt-4 max-w-4xl text-[clamp(1.25rem,3.2vw,2.15rem)] leading-tight font-normal">
+          <h1 className="mt-4 max-w-4xl text-[clamp(1.25rem,3.3vw,2.25rem)] leading-tight font-normal">
             {hero.lede}
           </h1>
         </div>
@@ -37,6 +37,7 @@ export default function HomePage() {
           ))}
         </ul>
       </Container>
+      </section>
 
       <section id="work" className="scroll-mt-20 border-t border-border">
         <Container className="py-16 md:py-24">
@@ -143,17 +144,6 @@ export default function HomePage() {
               {about.map((paragraph) => (
                 <p key={paragraph}>{paragraph}</p>
               ))}
-            </div>
-          </div>
-        </Container>
-      </section>
-
-      <section id="start" className="scroll-mt-24 border-t border-border">
-        <Container className="grid gap-12 py-16 md:grid-cols-12 md:py-24">
-          <div className="md:col-span-7">
-            <h2 className="text-4xl tracking-tight md:text-5xl">Contact me</h2>
-            <div className="mt-8">
-              <ContactForm />
             </div>
           </div>
         </Container>

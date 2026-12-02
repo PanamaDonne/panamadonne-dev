@@ -26,7 +26,7 @@ export const hero = {
 
 export const facts = [
   "Product work across mobile apps, web & the server.",
-  "On site / hybrid in Malmö / Lund & Copenhagen. Remote elsewhere",
+  "On site / hybrid in Malmö, Lund and Copenhagen. Remote elsewhere",
   "I speak Swedish, English and Portuguese (BR)",
 ] as const;
 

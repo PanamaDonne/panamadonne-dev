@@ -4,7 +4,6 @@ import { Host_Grotesk } from "next/font/google";
 import { headers } from "next/headers";
 import { connection } from "next/server";
 
-import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import { site } from "@/lib/site";
 
@@ -61,7 +60,7 @@ async function metadataBase(): Promise<URL> {
 }
 
 export const viewport: Viewport = {
-  themeColor: "#f5f5f5",
+  themeColor: "#ffffff",
   colorScheme: "light",
 };
 
@@ -97,7 +96,6 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <div id="content" className="flex-1">
           {children}
         </div>
-        <SiteFooter />
         <Suspense fallback={null}>
           <RequestMetadata />
         </Suspense>
