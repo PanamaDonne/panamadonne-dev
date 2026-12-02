@@ -104,7 +104,13 @@ export default function HomePage() {
               );
             })}
           </div>
-          <h3 className="mt-16 text-3xl tracking-tight">Also built</h3>
+          <div className="mt-16 max-w-2xl">
+            <h3 className="text-3xl tracking-tight">Also built</h3>
+            <p className="mt-4 text-muted-foreground">
+              During my time at Shinner, for other clients. Shinner made its
+              own products, and it also did consultancy.
+            </p>
+          </div>
           <div className="mt-4">
             {moreOrder.map((slug, index) => {
               const study = studies[slug];
