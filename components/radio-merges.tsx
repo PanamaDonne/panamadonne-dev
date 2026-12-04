@@ -1,11 +1,14 @@
-import { cacheLife } from "next/cache";
-
 import { latestRadioMerges } from "@/lib/radio-merges";
 
-export async function RadioMergeLog() {
-  "use cache";
-  cacheLife("hours");
+export function RadioMergeLogFallback() {
+  return (
+    <div className="mt-8 max-w-2xl">
+      <p className="text-sm text-muted-foreground">Latest on main</p>
+    </div>
+  );
+}
 
+export async function RadioMergeLog() {
   const merges = await latestRadioMerges();
   if (merges.length === 0) return null;
 

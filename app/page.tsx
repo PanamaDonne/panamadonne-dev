@@ -1,7 +1,11 @@
+import { Suspense } from "react";
 import Link from "next/link";
 
 import { Container } from "@/components/container";
-import { RadioMergeLog } from "@/components/radio-merges";
+import {
+  RadioMergeLog,
+  RadioMergeLogFallback,
+} from "@/components/radio-merges";
 import {
   about,
   earlier,
@@ -140,7 +144,11 @@ export default function HomePage() {
                 >
                   {hobby.label}
                 </a>
-                {hobby.href.endsWith("/radio-days") ? <RadioMergeLog /> : null}
+                {hobby.href.endsWith("/radio-days") ? (
+                  <Suspense fallback={<RadioMergeLogFallback />}>
+                    <RadioMergeLog />
+                  </Suspense>
+                ) : null}
               </article>
             ))}
           </div>

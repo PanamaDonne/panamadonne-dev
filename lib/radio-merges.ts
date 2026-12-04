@@ -20,6 +20,7 @@ export async function latestRadioMerges(): Promise<RadioMerge[]> {
     const response = await fetch(
       `https://api.github.com/repos/${REPO}/commits?sha=main&per_page=30`,
       {
+        cache: "no-store",
         headers: {
           Accept: "application/vnd.github+json",
           "User-Agent": "daniel-hansson-site",
